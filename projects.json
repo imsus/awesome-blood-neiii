@@ -87,6 +87,14 @@
       "description": "A sandboxed Bash shell with an in-memory filesystem, for running scripts without touching the host. Try it at ilyasakin.dev/bloodkit."
     },
     {
+      "name": "Bloodleaf",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/imsus/bloodleaf",
+      "description": "A static site generator for Markdown and HTML templates that shows what a change does to the finished site.",
+      "image": "https://raw.githubusercontent.com/imsus/bloodleaf/HEAD/site/static/leaf.svg"
+    },
+    {
       "name": "bport",
       "category": "Programs",
       "subcategory": "Command Line",
